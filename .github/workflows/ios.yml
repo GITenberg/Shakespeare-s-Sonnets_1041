@@ -1,6 +1,6 @@
 name: iOS starter workflow
 
-on:
+on: test(s)
   push:
     branches: [ "master" ]
   pull_request:
